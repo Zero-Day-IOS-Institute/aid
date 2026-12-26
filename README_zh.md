@@ -58,6 +58,8 @@ Microsoft Store 版不使用 Apple Mobile Device Service，也不要求 `iTunes.
 
 Windows 不允许未打包的桌面进程直接从 WindowsApps 加载 DLL，因此 `aid-cli` 会把所需的 Store DLL 一次性镜像到 `%LOCALAPPDATA%\aid\runtime` 下按包版本区分的缓存目录。
 
+使用桌面版 iTunes 时，授权速度明显快于 Microsoft Store 版。为了获得更好的使用体验，建议优先使用桌面版 iTunes。
+
 ### 源码编译环境
 
 - Visual Studio 2022，包含 C++ 工具链。
@@ -91,8 +93,8 @@ git clone https://github.com/microsoft/vcpkg
 
 ### iTunes 下载
 
-- [Windows 64 位版 iTunes（最新非 Microsoft Store 版）](https://www.apple.com/itunes/download/win64)
-- [Windows 32 位版 iTunes（最新非 Microsoft Store 版）](https://www.apple.com/itunes/download/win32)
+- [Windows 64 位版 iTunes（最新桌面版）](https://www.apple.com/itunes/download/win64)
+- [Windows 32 位版 iTunes（最新桌面版）](https://www.apple.com/itunes/download/win32)
 - [Windows 64 位版 iTunes 12.6.5.3（带 App Store）](https://secure-appldnld.apple.com/itunes12/091-33626-20170922-F51D3530-A003-11E7-8324-03D19A97A551/iTunes64Setup.exe)
 - [Windows 32 位版 iTunes 12.6.5.3（带 App Store）](https://secure-appldnld.apple.com/itunes12/091-33627-20170922-EF8CB708-9FEF-11E7-8504-92CF9A97A551/iTunesSetup.exe)
 - [macOS 64 位版 iTunes 12.6.5.3（带 App Store）](https://secure-appldnld.apple.com/itunes12/091-33628-20170922-EF8F0FE4-9FEF-11E7-B113-91CF9A97A551/iTunes12.6.3.dmg)
